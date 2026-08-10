@@ -1,0 +1,32 @@
+<svg width="1440" height="920" viewBox="0 0 1440 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="920" rx="28" fill="#0B0F17"/>
+  <rect x="36" y="32" width="820" height="856" rx="24" fill="#101722"/>
+  <rect x="886" y="32" width="518" height="856" rx="24" fill="#131B28"/>
+  <text x="926" y="92" fill="#F9FAFB" font-family="Arial, sans-serif" font-size="34" font-weight="700">payments-worker</text>
+  <text x="926" y="126" fill="#94A3B8" font-family="Arial, sans-serif" font-size="18">0/2 replicas running • last update 2026-08-10 16:52</text>
+  <rect x="926" y="168" width="438" height="252" rx="20" fill="#0E1521" stroke="#243041"/>
+  <circle cx="960" cy="208" r="8" fill="#EF4444"/>
+  <text x="980" y="214" fill="#F9FAFB" font-family="Arial, sans-serif" font-size="24" font-weight="700">Restart loop detected</text>
+  <text x="960" y="256" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="18">Service has restarted more than 3 times in the last 10 minutes.</text>
+  <text x="960" y="292" fill="#94A3B8" font-family="Arial, sans-serif" font-size="18">Likely cause: missing env vars, health checks, or OOM kill.</text>
+  <rect x="960" y="330" width="370" height="54" rx="14" fill="#07101A" stroke="#14532D"/>
+  <text x="978" y="362" fill="#BBF7D0" font-family="Courier New, monospace" font-size="16">docker service ps payments-worker --no-trunc</text>
+  <rect x="926" y="452" width="438" height="178" rx="20" fill="#0E1521" stroke="#243041"/>
+  <text x="960" y="492" fill="#F9FAFB" font-family="Arial, sans-serif" font-size="22" font-weight="700">Recent Logs</text>
+  <text x="960" y="530" fill="#93C5FD" font-family="Courier New, monospace" font-size="16">boot: loading config</text>
+  <text x="960" y="560" fill="#FCA5A5" font-family="Courier New, monospace" font-size="16">fatal: DATABASE_URL is not set</text>
+  <text x="960" y="590" fill="#94A3B8" font-family="Courier New, monospace" font-size="16">exit status 1</text>
+  <rect x="926" y="662" width="438" height="168" rx="20" fill="#0E1521" stroke="#243041"/>
+  <text x="960" y="702" fill="#F9FAFB" font-family="Arial, sans-serif" font-size="22" font-weight="700">Task Timeline</text>
+  <text x="960" y="744" fill="#EF4444" font-family="Courier New, monospace" font-size="16">failed     payments-worker.1    node-a    exit=1</text>
+  <text x="960" y="774" fill="#EF4444" font-family="Courier New, monospace" font-size="16">failed     payments-worker.1    node-a    exit=1</text>
+  <text x="960" y="804" fill="#F59E0B" font-family="Courier New, monospace" font-size="16">starting   payments-worker.1    node-a</text>
+  <g>
+    <rect x="72" y="80" width="748" height="172" rx="20" fill="#172030" stroke="#243041"/>
+    <text x="104" y="128" fill="#F9FAFB" font-family="Courier New, monospace" font-size="24">payments-worker</text>
+    <text x="104" y="160" fill="#94A3B8" font-family="Arial, sans-serif" font-size="18">registry.local/payments:2.7.1</text>
+    <text x="104" y="220" fill="#EF4444" font-family="Arial, sans-serif" font-size="30" font-weight="700">0/2 replicas</text>
+    <rect x="650" y="110" width="126" height="36" rx="18" fill="#3A1718"/>
+    <text x="676" y="134" fill="#FCA5A5" font-family="Arial, sans-serif" font-size="16" font-weight="700">Critical</text>
+  </g>
+</svg>

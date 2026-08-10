@@ -1,0 +1,29 @@
+<svg width="1440" height="640" viewBox="0 0 1440 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="640" rx="32" fill="#0B0F17"/>
+  <rect x="32" y="32" width="1376" height="576" rx="28" fill="url(#paint0_linear)"/>
+  <rect x="72" y="80" width="1296" height="480" rx="24" fill="#101722" stroke="#1F2937"/>
+  <rect x="112" y="120" width="160" height="44" rx="22" fill="#162033"/>
+  <circle cx="136" cy="142" r="8" fill="#22C55E"/>
+  <text x="156" y="148" fill="#E5E7EB" font-family="Arial, sans-serif" font-size="18" font-weight="700">Swarm Sentinel</text>
+  <text x="112" y="210" fill="#F9FAFB" font-family="Arial, sans-serif" font-size="54" font-weight="700">Diagnose Docker Swarm Like an Operator</text>
+  <text x="112" y="256" fill="#94A3B8" font-family="Arial, sans-serif" font-size="24">Live service health, task failures, overlay network issues, and exact remediation commands.</text>
+  <rect x="112" y="316" width="196" height="54" rx="16" fill="#1D4ED8"/>
+  <text x="147" y="350" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" font-weight="700">Scan Cluster</text>
+  <rect x="112" y="408" width="520" height="96" rx="20" fill="#0B1220" stroke="#233045"/>
+  <text x="144" y="447" fill="#22C55E" font-family="Courier New, monospace" font-size="22">4 / 5 services healthy</text>
+  <text x="144" y="481" fill="#CBD5E1" font-family="Courier New, monospace" font-size="20">restart-loop detected on payments-worker</text>
+  <rect x="864" y="132" width="424" height="352" rx="24" fill="#0B1220" stroke="#243041"/>
+  <rect x="896" y="174" width="160" height="24" rx="12" fill="#1E293B"/>
+  <rect x="896" y="224" width="328" height="68" rx="18" fill="#111827"/>
+  <rect x="896" y="308" width="328" height="68" rx="18" fill="#111827"/>
+  <rect x="896" y="392" width="328" height="52" rx="14" fill="#14532D"/>
+  <text x="926" y="268" fill="#EF4444" font-family="Arial, sans-serif" font-size="18" font-weight="700">Restart loop detected</text>
+  <text x="926" y="352" fill="#F59E0B" font-family="Arial, sans-serif" font-size="18" font-weight="700">Overlay network warning</text>
+  <text x="926" y="425" fill="#DCFCE7" font-family="Courier New, monospace" font-size="16">docker service ps payments-worker --no-trunc</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="32" y1="32" x2="1408" y2="608" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+</svg>

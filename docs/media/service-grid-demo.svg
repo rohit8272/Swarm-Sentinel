@@ -1,0 +1,60 @@
+<svg width="1440" height="920" viewBox="0 0 1440 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="920" rx="28" fill="#0B0F17"/>
+  <rect x="36" y="32" width="1368" height="856" rx="24" fill="#101722"/>
+  <rect x="72" y="68" width="1296" height="88" rx="20" fill="#151E2C" stroke="#233045"/>
+  <text x="108" y="121" fill="#F9FAFB" font-family="Arial, sans-serif" font-size="34" font-weight="700">Swarm Sentinel</text>
+  <text x="412" y="121" fill="#22C55E" font-family="Courier New, monospace" font-size="22">4/5 services healthy</text>
+  <rect x="1144" y="90" width="176" height="44" rx="14" fill="#1D4ED8"/>
+  <text x="1186" y="118" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="20" font-weight="700">Scan Now</text>
+  <g>
+    <rect x="72" y="196" width="394" height="230" rx="22" fill="#172030" stroke="#243041"/>
+    <text x="104" y="242" fill="#F8FAFC" font-family="Courier New, monospace" font-size="24">edge-proxy</text>
+    <text x="104" y="274" fill="#94A3B8" font-family="Arial, sans-serif" font-size="18">nginx:alpine</text>
+    <text x="104" y="342" fill="#22C55E" font-family="Arial, sans-serif" font-size="34" font-weight="700">3/3</text>
+    <rect x="104" y="366" width="290" height="12" rx="6" fill="#1F2937"/>
+    <rect x="104" y="366" width="290" height="12" rx="6" fill="#22C55E"/>
+    <rect x="318" y="220" width="108" height="34" rx="17" fill="#16301F"/>
+    <text x="340" y="242" fill="#86EFAC" font-family="Arial, sans-serif" font-size="16" font-weight="700">Healthy</text>
+  </g>
+  <g>
+    <rect x="524" y="196" width="394" height="230" rx="22" fill="#172030" stroke="#243041"/>
+    <text x="556" y="242" fill="#F8FAFC" font-family="Courier New, monospace" font-size="24">payments-worker</text>
+    <text x="556" y="274" fill="#94A3B8" font-family="Arial, sans-serif" font-size="18">registry.local/payments:2.7.1</text>
+    <text x="556" y="342" fill="#EF4444" font-family="Arial, sans-serif" font-size="34" font-weight="700">0/2</text>
+    <rect x="556" y="366" width="290" height="12" rx="6" fill="#1F2937"/>
+    <rect x="750" y="220" width="98" height="34" rx="17" fill="#3A1718"/>
+    <text x="771" y="242" fill="#FCA5A5" font-family="Arial, sans-serif" font-size="16" font-weight="700">Critical</text>
+    <rect x="556" y="388" width="114" height="32" rx="16" fill="#422006"/>
+    <text x="582" y="409" fill="#FCD34D" font-family="Arial, sans-serif" font-size="15" font-weight="700">2 issues</text>
+  </g>
+  <g>
+    <rect x="976" y="196" width="394" height="230" rx="22" fill="#172030" stroke="#243041"/>
+    <text x="1008" y="242" fill="#F8FAFC" font-family="Courier New, monospace" font-size="24">metrics-api</text>
+    <text x="1008" y="274" fill="#94A3B8" font-family="Arial, sans-serif" font-size="18">ghcr.io/team/metrics-api:1.12.0</text>
+    <text x="1008" y="342" fill="#F59E0B" font-family="Arial, sans-serif" font-size="34" font-weight="700">1/2</text>
+    <rect x="1008" y="366" width="290" height="12" rx="6" fill="#1F2937"/>
+    <rect x="1008" y="366" width="145" height="12" rx="6" fill="#F59E0B"/>
+    <rect x="1214" y="220" width="112" height="34" rx="17" fill="#3F2509"/>
+    <text x="1232" y="242" fill="#FCD34D" font-family="Arial, sans-serif" font-size="16" font-weight="700">Degraded</text>
+  </g>
+  <g>
+    <rect x="72" y="468" width="394" height="230" rx="22" fill="#172030" stroke="#243041"/>
+    <text x="104" y="514" fill="#F8FAFC" font-family="Courier New, monospace" font-size="24">auth-api</text>
+    <text x="104" y="546" fill="#94A3B8" font-family="Arial, sans-serif" font-size="18">ghcr.io/team/auth-api:5.3.0</text>
+    <text x="104" y="614" fill="#22C55E" font-family="Arial, sans-serif" font-size="34" font-weight="700">2/2</text>
+    <rect x="104" y="638" width="290" height="12" rx="6" fill="#1F2937"/>
+    <rect x="104" y="638" width="290" height="12" rx="6" fill="#22C55E"/>
+    <rect x="318" y="492" width="108" height="34" rx="17" fill="#16301F"/>
+    <text x="340" y="514" fill="#86EFAC" font-family="Arial, sans-serif" font-size="16" font-weight="700">Healthy</text>
+  </g>
+  <g>
+    <rect x="524" y="468" width="394" height="230" rx="22" fill="#172030" stroke="#243041"/>
+    <text x="556" y="514" fill="#F8FAFC" font-family="Courier New, monospace" font-size="24">reporting-job</text>
+    <text x="556" y="546" fill="#94A3B8" font-family="Arial, sans-serif" font-size="18">python:3.12-slim</text>
+    <text x="556" y="614" fill="#22C55E" font-family="Arial, sans-serif" font-size="34" font-weight="700">1/1</text>
+    <rect x="556" y="638" width="290" height="12" rx="6" fill="#1F2937"/>
+    <rect x="556" y="638" width="290" height="12" rx="6" fill="#22C55E"/>
+    <rect x="770" y="492" width="108" height="34" rx="17" fill="#16301F"/>
+    <text x="792" y="514" fill="#86EFAC" font-family="Arial, sans-serif" font-size="16" font-weight="700">Healthy</text>
+  </g>
+</svg>

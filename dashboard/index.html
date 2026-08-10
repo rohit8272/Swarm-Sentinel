@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swarm Sentinel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <div class="brand-mark">SS</div>
+        <div>
+          <p class="eyebrow">Docker Swarm Diagnostics</p>
+          <h1>Swarm Sentinel</h1>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <div class="health-pill" id="health-pill">
+          <span class="health-dot neutral"></span>
+          <span id="health-text">Waiting for cluster data</span>
+        </div>
+        <div class="timestamp" id="last-updated">Not scanned yet</div>
+        <button class="scan-button" id="scan-button" type="button">
+          <span class="spinner hidden" id="scan-spinner"></span>
+          <span>Scan Now</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-layout">
+      <section class="service-section">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Live Services</p>
+            <h2>Cluster Overview</h2>
+          </div>
+          <p class="section-copy">Auto-refreshes every 30 seconds with live swarm state.</p>
+        </div>
+        <div class="error-banner hidden" id="error-banner"></div>
+        <div class="service-grid" id="service-grid" aria-live="polite"></div>
+      </section>
+
+      <aside class="detail-panel" id="detail-panel" aria-hidden="true">
+        <div class="detail-header">
+          <div>
+            <p class="eyebrow">Diagnosis</p>
+            <h3 id="detail-title">Select a service</h3>
+          </div>
+          <button class="icon-button" id="close-panel" type="button" aria-label="Close details">×</button>
+        </div>
+        <div class="detail-meta" id="detail-meta"></div>
+        <div class="detail-body" id="detail-body">
+          <div class="empty-panel">
+            <p>Choose a service card to inspect issues, fix commands, and recent logs.</p>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <template id="service-card-template">
+    <button class="service-card" type="button">
+      <div class="card-header">
+        <div>
+          <div class="service-name"></div>
+          <div class="service-image"></div>
+        </div>
+        <div class="status-badge"></div>
+      </div>
+      <div class="replica-row">
+        <div class="replica-text"></div>
+        <div class="issue-chip hidden"></div>
+      </div>
+      <div class="replica-bar">
+        <div class="replica-bar-fill"></div>
+      </div>
+      <div class="card-footer">
+        <span class="last-update"></span>
+        <span class="inspect-link">Inspect</span>
+      </div>
+    </button>
+  </template>
+
+  <template id="issue-template">
+    <article class="issue-card">
+      <div class="issue-heading">
+        <div class="issue-title-wrap">
+          <span class="issue-severity-dot"></span>
+          <h4 class="issue-title"></h4>
+        </div>
+        <span class="issue-code"></span>
+      </div>
+      <p class="issue-text issue-explanation"></p>
+      <p class="issue-text issue-root-cause"></p>
+      <div class="evidence-block hidden">
+        <h5>Evidence</h5>
+        <ul class="evidence-list"></ul>
+      </div>
+      <div class="command-block">
+        <div class="command-header">
+          <span>Fix Command</span>
+          <button class="copy-button" type="button">Copy</button>
+        </div>
+        <pre class="command-code"></pre>
+      </div>
+      <div class="investigate-row hidden">
+        <span>Investigate:</span>
+        <code class="investigate-code"></code>
+      </div>
+    </article>
+  </template>
+
+  <template id="task-template">
+    <div class="task-row">
+      <div class="task-state"></div>
+      <div class="task-copy">
+        <div class="task-name"></div>
+        <div class="task-message"></div>
+      </div>
+    </div>
+  </template>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
